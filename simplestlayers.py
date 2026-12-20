@@ -1,3 +1,6 @@
+# Copyright (c) 2020 Willy Rempel
+# SPDX-License-Identifier: LicenseRef-MITNC-1.0
+
 import numpy as np
 
 
