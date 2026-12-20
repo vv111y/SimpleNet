@@ -20,3 +20,6 @@ A very simple feed forward neural network framework in the style of pytorch. Inc
     - softmax
 
 Designed for pedagogy; the code is kept as minimal as possible so the essentials are clear. 
+
+* License
+Original repository material is available under [[file:LICENSE][MITNC-1.0]] (source-available). Third-party dependencies retain their own terms.
